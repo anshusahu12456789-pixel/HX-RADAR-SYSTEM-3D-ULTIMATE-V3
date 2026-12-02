@@ -1,0 +1,31 @@
+{
+  "name": "hx-radar-system-3d-ultimate-v2",
+  "version": "1.0.0",
+  "description": "Advanced 3D Aerospace Radar and Surveillance Dashboard",
+  "main": "main.js",
+  "author": "Himanshu Sahu",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.8",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "electron": "^34.2.0",
+    "electron-builder": "^26.0.12",
+    "serialport": "^13.0.0"
+  },
+  "build": {
+    "appId": "com.hxradar.system3d",
+    "productName": "HX RADAR SYSTEM 3D ULTIMATE",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
